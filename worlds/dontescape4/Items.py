@@ -163,7 +163,7 @@ PROGRESSION_ITEMS = {
     "sledge_handle", "sledge_head", "sidereal_id_key",
     "outpost_card", "moon_card", "remote", "gluegun",
 
-    # Day 1-3 survival, vehicle, and hazard gear
+    # Day 1-2 survival, vehicle, and hazard gear
     "chemsuit_dmg_dmg", "mask_filter", "watersprayer",
     "pest1", "pest2", "sonic", "sonic_remote",
     "spiderpest1", "spiderpest2", "spiderpest3", "spiderpest4",
@@ -171,8 +171,14 @@ PROGRESSION_ITEMS = {
     "canister_empty", "canister2_empty", "ext_cord", "ac",
     "coat1", "coat2", "coat3", "coat4", "thermalb",
     "heat_absorber1", "heat_absorber2", "heat_absorber3",
+
+    # Day 3 Outskirts, Thunderstorm, and Bandits defense gear
     "stormcatcher1", "stormcatcher2", "stormcatcher3",
     "pills", "catalyst", "poison", "maggot",
+    "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4",
+    "revolver_6", "gun_ammo", "rifle_6", "rifle_ammo", "scope", "silencer",
+    "window_bars1", "window_bars2", "window_bars3",
+    "board1", "board2", "board3",
 
     # Day 4 rocket and Moon escape parts
     "air_tanks", "disc1", "disc2", "duplexer", "engine_calibrator",

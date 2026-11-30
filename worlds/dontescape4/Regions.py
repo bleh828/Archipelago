@@ -4,44 +4,71 @@ from .Items import DontEscape4Item
 from .Locations import DontEscape4Location, location_table
 
 REGION_LOCATIONS: Dict[str, List[str]] = {
+    # --- DAY 1 ---
     "Day 1 - Farmhouse": [
-        "bandage", "board1", "board2", "board3", "ducttape", "key1", "key2",
-        "lighter", "nails1", "nails2", "paperclip", "pipe", "planks1",
-        "planks2", "straw", "tarpaulin", "towel_1", "towel_2",
-        "window_bars1", "window_foil1", "window_net1",
+        "bandage", "ducttape", "key1", "key2", "lighter", "nails1", "nails2",
+        "paperclip", "pipe", "planks1", "planks2", "straw", "tarpaulin",
+        "towel_1", "towel_2",
     ],
     "Day 1 - Locked Containers": [
         "rifle_6", "wad_of_cash", "wrench",
     ],
     "Day 1 - Wasteland": [
-        "bug", "canister2_empty", "canister_empty", "car_battery", "chem_glass",
-        "chemsuit_dmg_dmg", "crowbar", "drone", "gas_note", "ignitioncoil",
-        "invoices", "key3", "key4", "mask_filter", "nails3", "nails4",
-        "nails5", "pest1", "pest2", "pest_note", "planks3", "planks4", "rock",
-        "sonic", "sonic_remote", "spider_note", "spiderpest1", "spiderpest2",
-        "spiderpest3", "spiderpest4", "watersprayer", "wheel", "window_bars2",
-        "window_bars3", "window_foil2", "window_foil3", "window_net2",
-        "window_net3",
+        "canister_empty", "car_battery", "crowbar", "drone", "ignitioncoil",
+        "invoices", "key3", "key4", "nails3", "nails4", "nails5", "planks3",
+        "planks4", "rock", "wheel",
     ],
+    "Day 1 - Toxic Gas Event": [
+        "canister2_empty", "chem_glass", "chemsuit_dmg_dmg", "gas_note",
+        "mask_filter",
+    ],
+    "Day 1 - Spiders Event": [
+        "spider_note", "spiderpest1", "spiderpest2", "spiderpest3",
+        "spiderpest4", "watersprayer",
+    ],
+    "Day 1 - Locusts Event": [
+        "bug", "pest1", "pest2", "pest_note", "sonic", "sonic_remote",
+        "window_net1", "window_net2", "window_net3",
+    ],
+
+    # --- DAY 2 ---
     "Day 2 - Wasteland": [
-        "ac", "blanket", "blanketb", "canopener", "charcoal", "coat1",
-        "coat2", "coat3", "coat4", "deadbird", "ext_cord", "fan_broken",
-        "flag", "foodcan", "gas_tank", "heat_absorber1", "heat_absorber2",
-        "heat_absorber3", "hook", "hose", "knife", "locket", "rope",
-        "screwdriver", "sheet", "shovel", "thermalb", "water1", "water2",
-        "water3", "water4",
+        "canopener", "deadbird", "flag", "foodcan", "gas_tank", "hook", "hose",
+        "knife", "locket", "rope", "screwdriver", "shovel",
     ],
+    "Day 2 - Freezing Cold Event": [
+        "blanket", "blanketb", "charcoal", "coat1", "coat2", "coat3", "coat4",
+        "sheet", "thermalb",
+    ],
+    "Day 2 - Heatwave Event": [
+        "ac", "ext_cord", "fan_broken", "heat_absorber1", "heat_absorber2",
+        "heat_absorber3", "water1", "water2", "water3", "water4",
+        "window_foil1", "window_foil2", "window_foil3",
+    ],
+
+    # --- DAY 3 ---
     "Day 3 - Outskirts": [
-        "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4",
-        "catalyst", "gloves", "gun_ammo", "maggot", "mixer_catalyst_note",
-        "mixer_pills_note", "outpost_card", "pills", "poison", "revolver_6",
-        "rifle_ammo", "rock2", "scope", "sidereal_docs", "sidereal_id_key",
-        "sidereal_xero", "silencer", "sledge_handle", "sledge_head",
-        "stormcatcher1", "stormcatcher2", "stormcatcher3", "welder", "whiskey",
+        "catalyst", "maggot", "mixer_catalyst_note", "mixer_pills_note",
+        "outpost_card", "pills", "poison", "rock2", "sidereal_docs",
+        "sidereal_id_key", "sidereal_xero", "sledge_handle", "sledge_head",
+        "welder", "whiskey",
+    ],
+    "Day 3 - Hunting Cabin": [
+        "board1", "board2", "board3",
+    ],
+    "Day 3 - Bandits Event": [
+        "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4", "gun_ammo",
+        "revolver_6", "rifle_ammo", "scope", "silencer", "window_bars1",
+        "window_bars2", "window_bars3",
+    ],
+    "Day 3 - Thunderstorm Event": [
+        "gloves", "stormcatcher1", "stormcatcher2", "stormcatcher3",
     ],
     "Day 3 - Sidereal Generator Room": [
         "gluegun", "moon_card", "remote", "sidereal_secrets", "vials1", "vials2",
     ],
+
+    # --- DAY 4 ---
     "Day 4 - Sidereal Facility & Moon": [
         "air_tanks", "broom", "disc1", "disc2", "duplexer",
         "engine_calibrator", "finger", "gasket", "lioh_filter", "manifest",
@@ -60,7 +87,7 @@ def create_regions(multiworld: MultiWorld, player: int) -> None:
     menu = Region("Menu", player, multiworld)
     regions: Dict[str, Region] = {"Menu": menu}
 
-    # Create all POI regions and populate their locations
+    # Create all POI and event regions and populate their locations
     assigned = set()
     for region_name, loc_names in REGION_LOCATIONS.items():
         region = Region(region_name, player, multiworld)
@@ -72,7 +99,7 @@ def create_regions(multiworld: MultiWorld, player: int) -> None:
                 assigned.add(loc_name)
         regions[region_name] = region
 
-    # Fallback: attach any new locations you add later to Day 1 - Wasteland
+    # Fallback: attach any new locations added later to Day 1 - Wasteland
     for loc_name, loc_id in location_table.items():
         if loc_name not in assigned and loc_id is not None:
             regions["Day 1 - Wasteland"].locations.append(
@@ -85,13 +112,27 @@ def create_regions(multiworld: MultiWorld, player: int) -> None:
     add_event(regions["Day 3 - Outskirts"], player, "Day 3 Survived")
     add_event(regions["Day 4 - Sidereal Facility & Moon"], player, "Moon Escape")
 
-    # Connect regions
+    # Day 1 connections
     menu.connect(regions["Day 1 - Farmhouse"])
     regions["Day 1 - Farmhouse"].connect(regions["Day 1 - Wasteland"], "Leave Farmhouse")
     regions["Day 1 - Wasteland"].connect(regions["Day 1 - Locked Containers"], "Crowbar Containers")
+    regions["Day 1 - Wasteland"].connect(regions["Day 1 - Toxic Gas Event"], "Day 1 Toxic Gas")
+    regions["Day 1 - Wasteland"].connect(regions["Day 1 - Spiders Event"], "Day 1 Spiders")
+    regions["Day 1 - Wasteland"].connect(regions["Day 1 - Locusts Event"], "Day 1 Locusts")
+
+    # Day 2 connections
     regions["Day 1 - Wasteland"].connect(regions["Day 2 - Wasteland"], "Advance to Day 2")
+    regions["Day 2 - Wasteland"].connect(regions["Day 2 - Freezing Cold Event"], "Day 2 Freezing Cold")
+    regions["Day 2 - Wasteland"].connect(regions["Day 2 - Heatwave Event"], "Day 2 Heatwave")
+
+    # Day 3 connections
     regions["Day 2 - Wasteland"].connect(regions["Day 3 - Outskirts"], "Advance to Day 3")
+    regions["Day 3 - Outskirts"].connect(regions["Day 3 - Hunting Cabin"], "Hunting Cabin")
+    regions["Day 3 - Outskirts"].connect(regions["Day 3 - Bandits Event"], "Day 3 Bandits")
+    regions["Day 3 - Outskirts"].connect(regions["Day 3 - Thunderstorm Event"], "Day 3 Thunderstorm")
     regions["Day 3 - Outskirts"].connect(regions["Day 3 - Sidereal Generator Room"], "Sidereal Generator Door")
+
+    # Day 4 connections
     regions["Day 3 - Outskirts"].connect(regions["Day 4 - Sidereal Facility & Moon"], "Advance to Day 4")
 
     multiworld.regions.extend(regions.values())
