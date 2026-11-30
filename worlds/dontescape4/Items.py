@@ -36,7 +36,7 @@ item_table: Dict[str, ItemData] = {
     "coat2": ItemData(1024, ItemClassification.filler),
     "coat3": ItemData(1025, ItemClassification.filler),
     "coat4": ItemData(1026, ItemClassification.filler),
-    "crowbar": ItemData(1027, ItemClassification.filler),
+    "crowbar": ItemData(1027, ItemClassification.progression),
     "deadbird": ItemData(1028, ItemClassification.filler),
     "disc1": ItemData(1029, ItemClassification.filler),
     "disc2": ItemData(1030, ItemClassification.filler),
@@ -109,7 +109,7 @@ item_table: Dict[str, ItemData] = {
     "sheet": ItemData(1097, ItemClassification.filler),
     "shovel": ItemData(1098, ItemClassification.filler),
     "sidereal_docs": ItemData(1099, ItemClassification.filler),
-    "sidereal_id_key": ItemData(1100, ItemClassification.filler),
+    "sidereal_id_key": ItemData(1100, ItemClassification.progression),
     "sidereal_secrets": ItemData(1101, ItemClassification.filler),
     "sidereal_xero": ItemData(1102, ItemClassification.filler),
     "silencer": ItemData(1103, ItemClassification.filler),
@@ -156,3 +156,32 @@ item_table: Dict[str, ItemData] = {
     "wires": ItemData(1144, ItemClassification.filler),
     "wrench": ItemData(1145, ItemClassification.filler),
 }
+
+PROGRESSION_ITEMS = {
+    # Keys, tools, and access cards
+    "crowbar", "key1", "key2", "key3", "key4", "paperclip",
+    "sledge_handle", "sledge_head", "sidereal_id_key",
+    "outpost_card", "moon_card", "remote", "gluegun",
+
+    # Day 1-3 survival, vehicle, and hazard gear
+    "chemsuit_dmg_dmg", "mask_filter", "watersprayer",
+    "pest1", "pest2", "sonic", "sonic_remote",
+    "spiderpest1", "spiderpest2", "spiderpest3", "spiderpest4",
+    "car_battery", "ignitioncoil", "wheel", "gas_tank", "hose",
+    "canister_empty", "canister2_empty", "ext_cord", "ac",
+    "coat1", "coat2", "coat3", "coat4", "thermalb",
+    "heat_absorber1", "heat_absorber2", "heat_absorber3",
+    "stormcatcher1", "stormcatcher2", "stormcatcher3",
+    "pills", "catalyst", "poison", "maggot",
+
+    # Day 4 rocket and Moon escape parts
+    "air_tanks", "disc1", "disc2", "duplexer", "engine_calibrator",
+    "finger", "gasket", "lioh_filter", "metal_slab", "nav_chip",
+    "nuts_and_bolts", "transmission_belt", "voltmeter", "wire", "wires",
+}
+
+for item_name in PROGRESSION_ITEMS:
+    if item_name in item_table:
+        item_table[item_name] = ItemData(
+            item_table[item_name].code, ItemClassification.progression
+        )
