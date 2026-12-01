@@ -171,7 +171,7 @@ PROGRESSION_ITEMS = {
     "car_battery", "ignitioncoil", "wheel", "gas_tank", "hose",
     "canister_empty", "canister2_empty", "ext_cord", "ac",
     "coat1", "coat2", "coat3", "coat4", "thermalb",
-    "heat_absorber1", "heat_absorber2", "heat_absorber3",
+    "heat_absorber1", "heat_absorber2", "heat_absorber3","gasheater_empty" ,
 
     # Day 3 Outskirts, Thunderstorm, and Bandits defense gear
     "stormcatcher1", "stormcatcher2", "stormcatcher3",
