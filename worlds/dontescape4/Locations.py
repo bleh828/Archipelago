@@ -86,7 +86,6 @@ location_table: Dict[str, Optional[int]] = {
     "pest2": 2079,
     "pest_note": 2080,
     "pills": 2081,
-    "pipe": 2082,
     "planks1": 2083,
     "planks2": 2084,
     "planks3": 2085,

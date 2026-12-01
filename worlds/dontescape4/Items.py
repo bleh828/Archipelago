@@ -91,7 +91,6 @@ item_table: Dict[str, ItemData] = {
     "pest2": ItemData(1079, ItemClassification.filler),
     "pest_note": ItemData(1080, ItemClassification.filler),
     "pills": ItemData(1081, ItemClassification.filler),
-    "pipe": ItemData(1082, ItemClassification.filler),
     "planks1": ItemData(1083, ItemClassification.filler),
     "planks2": ItemData(1084, ItemClassification.filler),
     "planks3": ItemData(1085, ItemClassification.filler),
