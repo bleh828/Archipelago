@@ -44,7 +44,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
 
     # --- Day 3 Survival Requirements ---
     day3_reqs = [
-        "sledge_handle", "sledge_head", "sidereal_id_key", "outpost_card",
+        "hammer_handle", "broken_hammer", "sidereal_id_key", "outpost_card",
         "pills", "catalyst", "poison", "maggot",
     ]
     if options.day3_disaster.value in (Day3Disaster.option_thunderstorm, Day3Disaster.option_all):

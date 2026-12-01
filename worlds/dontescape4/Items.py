@@ -113,8 +113,8 @@ item_table: Dict[str, ItemData] = {
     "sidereal_secrets": ItemData(1101, ItemClassification.filler),
     "sidereal_xero": ItemData(1102, ItemClassification.filler),
     "silencer": ItemData(1103, ItemClassification.filler),
-    "sledge_handle": ItemData(1104, ItemClassification.filler),
-    "sledge_head": ItemData(1105, ItemClassification.filler),
+    "hammer_handle": ItemData(1104, ItemClassification.filler),
+    "broken_hammer": ItemData(1105, ItemClassification.filler),
     "sonic": ItemData(1106, ItemClassification.filler),
     "sonic_remote": ItemData(1107, ItemClassification.filler),
     "spider_note": ItemData(1108, ItemClassification.filler),
@@ -160,7 +160,7 @@ item_table: Dict[str, ItemData] = {
 PROGRESSION_ITEMS = {
     # Keys, tools, and access cards
     "crowbar", "key1", "key2", "key3", "key4", "paperclip",
-    "sledge_handle", "sledge_head", "sidereal_id_key",
+    "hammer_handle", "broken_hammer", "sidereal_id_key",
     "outpost_card", "moon_card", "remote", "gluegun",
 
     # Day 1-2 survival, vehicle, and hazard gear
