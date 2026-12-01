@@ -150,4 +150,5 @@ location_table: Dict[str, Optional[int]] = {
     "wire": 2143,
     "wires": 2144,
     "wrench": 2145,
+    "gasheater_empty": 2146,
 }

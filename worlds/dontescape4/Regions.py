@@ -38,7 +38,7 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     ],
     "Day 2 - Freezing Cold Event": [
         "blanket", "blanketb", "charcoal", "coat1", "coat2", "coat3", "coat4",
-        "sheet", "thermalb",
+        "sheet", "thermalb","gasheater_empty",
     ],
     "Day 2 - Heatwave Event": [
         "ac", "ext_cord", "fan_broken", "heat_absorber1", "heat_absorber2",

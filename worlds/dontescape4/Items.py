@@ -155,6 +155,7 @@ item_table: Dict[str, ItemData] = {
     "wire": ItemData(1143, ItemClassification.filler),
     "wires": ItemData(1144, ItemClassification.filler),
     "wrench": ItemData(1145, ItemClassification.filler),
+    "gasheater_empty": ItemData(1146, ItemClassification.filler),
 }
 
 PROGRESSION_ITEMS = {
