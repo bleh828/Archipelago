@@ -28,7 +28,6 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     ],
     "Day 1 - Locusts Event": [
         "bug", "pest1", "pest2", "pest_note", "sonic", "sonic_remote",
-        "window_net1", "window_net2", "window_net3",
     ],
 
     # --- DAY 2 ---
