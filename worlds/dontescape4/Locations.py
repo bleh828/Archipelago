@@ -21,7 +21,6 @@ location_table: Dict[str, Optional[int]] = {
     "bug": 2014,
     "canister2_empty": 2015,
     "canister_empty": 2016,
-    "canopener": 2017,
     "car_battery": 2018,
     "catalyst": 2019,
     "charcoal": 2020,

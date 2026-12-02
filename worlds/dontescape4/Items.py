@@ -26,7 +26,6 @@ item_table: Dict[str, ItemData] = {
     "bug": ItemData(1014, ItemClassification.filler),
     "canister2_empty": ItemData(1015, ItemClassification.filler),
     "canister_empty": ItemData(1016, ItemClassification.filler),
-    "canopener": ItemData(1017, ItemClassification.filler),
     "car_battery": ItemData(1018, ItemClassification.filler),
     "catalyst": ItemData(1019, ItemClassification.filler),
     "charcoal": ItemData(1020, ItemClassification.filler),
