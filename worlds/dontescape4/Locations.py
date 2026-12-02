@@ -53,6 +53,7 @@ location_table: Dict[str, Optional[int]] = {
     "heat_absorber2": 2047,
     "heat_absorber3": 2048,
     "hook": 2049,
+    "heater_broken": 2050,
     "ignitioncoil": 2051,
     "invoices": 2052,
     "key1": 2053,
