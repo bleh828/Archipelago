@@ -58,7 +58,6 @@ item_table: Dict[str, ItemData] = {
     "heat_absorber2": ItemData(1047, ItemClassification.filler),
     "heat_absorber3": ItemData(1048, ItemClassification.filler),
     "hook": ItemData(1049, ItemClassification.filler),
-    "hose": ItemData(1050, ItemClassification.filler),
     "ignitioncoil": ItemData(1051, ItemClassification.filler),
     "invoices": ItemData(1052, ItemClassification.filler),
     "key1": ItemData(1053, ItemClassification.filler),

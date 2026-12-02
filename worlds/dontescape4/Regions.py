@@ -33,7 +33,7 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
 
     # --- DAY 2 ---
     "Day 2 - Wasteland": [
-        "deadbird", "flag", "foodcan", "gas_tank", "hook", "hose",
+        "deadbird", "flag", "foodcan", "gas_tank", "hook",
         "knife", "locket", "rope", "screwdriver", "shovel",
     ],
     "Day 2 - Freezing Cold Event": [
