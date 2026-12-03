@@ -17,7 +17,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
     )
 
     # --- Day 1 Survival Requirements ---
-    day1_reqs = ["crowbar", "key1", "key2", "key3", "key4", "paperclip"]
+    day1_reqs = ["crowbar", "key2", "key3", "key4", "paperclip"]
     if options.day1_disaster.value in (Day1Disaster.option_toxic_gas, Day1Disaster.option_all):
         day1_reqs += ["chemsuit_dmg_dmg", "mask_filter", "canister2_empty"]
     if options.day1_disaster.value in (Day1Disaster.option_spiders, Day1Disaster.option_all):

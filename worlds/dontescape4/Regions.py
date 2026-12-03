@@ -6,7 +6,7 @@ from .Locations import DontEscape4Location, location_table
 REGION_LOCATIONS: Dict[str, List[str]] = {
     # --- DAY 1 ---
     "Day 1 - Farmhouse": [
-        "bandage", "ducttape", "key1", "key2", "lighter", "nails1", "nails2",
+        "bandage", "ducttape", "key2", "lighter", "nails1", "nails2",
         "paperclip", "planks1", "planks2", "tarpaulin",
         "towel_1", "towel_2",
     ],

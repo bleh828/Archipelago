@@ -60,7 +60,6 @@ item_table: Dict[str, ItemData] = {
     "heater_broken": ItemData(1050, ItemClassification.filler),
     "ignitioncoil": ItemData(1051, ItemClassification.filler),
     "invoices": ItemData(1052, ItemClassification.filler),
-    "key1": ItemData(1053, ItemClassification.filler),
     "key2": ItemData(1054, ItemClassification.filler),
     "key3": ItemData(1055, ItemClassification.filler),
     "key4": ItemData(1056, ItemClassification.filler),
@@ -149,6 +148,7 @@ item_table: Dict[str, ItemData] = {
     "wires": ItemData(1144, ItemClassification.filler),
     "wrench": ItemData(1145, ItemClassification.filler),
     "gasheater_empty": ItemData(1146, ItemClassification.filler),
+    "fingerprint": ItemData(1147, ItemClassification.filler),
 }
 
 PROGRESSION_ITEMS = {

@@ -55,7 +55,6 @@ location_table: Dict[str, Optional[int]] = {
     "heater_broken": 2050,
     "ignitioncoil": 2051,
     "invoices": 2052,
-    "key1": 2053,
     "key2": 2054,
     "key3": 2055,
     "key4": 2056,
@@ -144,4 +143,5 @@ location_table: Dict[str, Optional[int]] = {
     "wires": 2144,
     "wrench": 2145,
     "gasheater_empty": 2146,
+    "fingerprint": 2147,
 }
