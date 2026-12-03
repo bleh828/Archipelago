@@ -31,7 +31,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
     )
 
     # --- Day 2 Survival Requirements ---
-    day2_reqs = ["car_battery", "ignitioncoil", "wheel", "gas_tank", "canister_empty"]
+    day2_reqs = ["ignitioncoil", "wheel", "gas_tank", "canister_empty"]
     if options.day2_disaster.value in (Day2Disaster.option_freezing_cold, Day2Disaster.option_all):
         day2_reqs += ["coat1", "coat2", "coat3", "coat4", "thermalb","gasheater_empty"]
     if options.day2_disaster.value in (Day2Disaster.option_heatwave, Day2Disaster.option_all):

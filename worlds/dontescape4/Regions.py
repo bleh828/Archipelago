@@ -7,14 +7,14 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     # --- DAY 1 ---
     "Day 1 - Farmhouse": [
         "bandage", "ducttape", "key1", "key2", "lighter", "nails1", "nails2",
-        "paperclip", "planks1", "planks2", "straw", "tarpaulin",
+        "paperclip", "planks1", "planks2", "tarpaulin",
         "towel_1", "towel_2",
     ],
     "Day 1 - Locked Containers": [
         "rifle_6", "wad_of_cash", "wrench",
     ],
     "Day 1 - Wasteland": [
-        "canister_empty", "car_battery", "crowbar", "drone", "ignitioncoil",
+        "canister_empty", "crowbar", "drone", "ignitioncoil",
         "invoices", "key3", "key4", "nails3", "nails4", "nails5", "planks3",
         "planks4", "rock", "wheel",
     ],
