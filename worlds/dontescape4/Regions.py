@@ -57,7 +57,7 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     ],
     "Day 3 - Bandits Event": [
         "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4", "gun_ammo",
-        "revolver_6", "rifle_ammo", "scope", "silencer", "window_bars1",
+        "revolver_0", "rifle_ammo", "scope", "silencer", "window_bars1",
         "window_bars2", "window_bars3",
     ],
     "Day 3 - Thunderstorm Event": [

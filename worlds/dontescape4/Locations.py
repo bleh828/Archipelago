@@ -89,7 +89,7 @@ location_table: Dict[str, Optional[int]] = {
     "planks4": 2086,
     "poison": 2087,
     "remote": 2088,
-    "revolver_6": 2089,
+    "revolver_0": 2089,
     "rifle_6": 2090,
     "rifle_ammo": 2091,
     "rock": 2092,

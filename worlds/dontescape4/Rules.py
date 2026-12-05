@@ -48,7 +48,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
     if options.day3_disaster.value in (Day3Disaster.option_bandits, Day3Disaster.option_all):
         day3_reqs += [
             "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4",
-            "revolver_6", "gun_ammo", "rifle_6", "rifle_ammo", "scope", "silencer",
+            "revolver_0", "gun_ammo", "rifle_6", "rifle_ammo", "scope", "silencer",
             "window_bars1", "window_bars2", "window_bars3",
             "board1", "board2", "board3",
         ]
