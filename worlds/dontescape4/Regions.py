@@ -49,7 +49,7 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     "Day 3 - Outskirts": [
         "catalyst", "maggot", "mixer_catalyst_note", "mixer_pills_note",
         "outpost_card", "pills", "poison", "rock2", "sidereal_docs",
-        "sidereal_id_key", "sidereal_xero", "hammer_handle", "broken_hammer",
+        "sidereal_xero", "hammer_handle", "broken_hammer",
         "welder", "whiskey",
     ],
     "Day 3 - Hunting Cabin": [

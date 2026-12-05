@@ -11,10 +11,6 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
         multiworld.get_entrance("Crowbar Containers", player),
         lambda state: state.has("crowbar", player),
     )
-    set_rule(
-        multiworld.get_entrance("Sidereal Generator Door", player),
-        lambda state: state.has("sidereal_id_key", player),
-    )
 
     # --- Day 1 Survival Requirements ---
     day1_reqs = ["crowbar", "key2", "key3", "key4", "paperclip"]
@@ -44,7 +40,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
 
     # --- Day 3 Survival Requirements ---
     day3_reqs = [
-        "hammer_handle", "broken_hammer", "sidereal_id_key", "outpost_card",
+        "hammer_handle", "broken_hammer", "outpost_card",
         "pills", "catalyst", "poison", "maggot",
     ]
     if options.day3_disaster.value in (Day3Disaster.option_thunderstorm, Day3Disaster.option_all):

@@ -100,7 +100,6 @@ location_table: Dict[str, Optional[int]] = {
     "sheet": 2097,
     "shovel": 2098,
     "sidereal_docs": 2099,
-    "sidereal_id_key": 2100,
     "sidereal_secrets": 2101,
     "sidereal_xero": 2102,
     "silencer": 2103,
