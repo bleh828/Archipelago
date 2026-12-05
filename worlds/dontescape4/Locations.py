@@ -143,4 +143,5 @@ location_table: Dict[str, Optional[int]] = {
     "gasheater_empty": 2146,
     "fingerprint": 2147,
     "hose": 2148,
+    "food_bag": 2149,
 }
