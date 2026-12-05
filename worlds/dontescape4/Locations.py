@@ -62,7 +62,6 @@ location_table: Dict[str, Optional[int]] = {
     "lighter": 2058,
     "lioh_filter": 2059,
     "locket": 2060,
-    "maggot": 2061,
     "manifest": 2062,
     "mask_filter": 2063,
     "metal_slab": 2064,

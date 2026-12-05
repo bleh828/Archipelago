@@ -67,7 +67,6 @@ item_table: Dict[str, ItemData] = {
     "lighter": ItemData(1058, ItemClassification.filler),
     "lioh_filter": ItemData(1059, ItemClassification.filler),
     "locket": ItemData(1060, ItemClassification.filler),
-    "maggot": ItemData(1061, ItemClassification.filler),
     "manifest": ItemData(1062, ItemClassification.filler),
     "mask_filter": ItemData(1063, ItemClassification.filler),
     "metal_slab": ItemData(1064, ItemClassification.filler),
@@ -168,7 +167,7 @@ PROGRESSION_ITEMS = {
 
     # Day 3 Outskirts, Thunderstorm, and Bandits defense gear
     "stormcatcher1", "stormcatcher2", "stormcatcher3",
-    "pills", "catalyst", "poison", "maggot",
+    "pills", "catalyst", "poison",
     "bear_trap_1", "bear_trap_2", "bear_trap_3", "bear_trap_4",
     "revolver_0", "gun_ammo", "rifle_6", "rifle_ammo", "scope", "silencer",
     "window_bars1", "window_bars2", "window_bars3",
