@@ -14,7 +14,7 @@ class DontEscape4World(World):
     options: DontEscape4Options
 
     item_name_to_id = {name: data.code for name, data in item_table.items() if data.code is not None}
-    location_name_to_id = {name: code for name, code in location_table.items() if code is not None}
+    location_name_to_id = {name: data.code for name, data in location_table.items() if data.code is not None}
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
