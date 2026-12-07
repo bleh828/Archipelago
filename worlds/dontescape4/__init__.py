@@ -7,7 +7,6 @@ from .Regions import create_regions
 from .Rules import set_rules
 from .Options import DontEscape4Options
 
-
 class DontEscape4World(World):
     """Don't Escape: 4 Archipelago World"""
     game = "Don't Escape 4"
@@ -16,6 +15,20 @@ class DontEscape4World(World):
 
     item_name_to_id = {name: data.code for name, data in item_table.items() if data.code is not None}
     location_name_to_id = {name: code for name, code in location_table.items() if code is not None}
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.day1_disaster = ""
+        self.day2_disaster = ""
+        self.day3_disaster = ""
+        self.day4_disaster = ""
+
+    def generate_early(self) -> None:
+        # Randomly lock in disasters and goals based on the seed
+        self.day1_disaster = self.random.choice(["bugs", "spiders", "gas"])
+        self.day2_disaster = self.random.choice(["hot", "cold"])
+        self.day3_disaster = self.random.choice(["bandits", "storm"])
+        self.day4_disaster = self.random.choice(["air", "fuel", "both", "none"])
 
     def create_regions(self) -> None:
         create_regions(self.multiworld, self.player)
@@ -37,7 +50,9 @@ class DontEscape4World(World):
 
     def fill_slot_data(self) -> Dict[str, Any]:
         return {
-            "day1_disaster": self.options.day1_disaster.value,
-            "day2_disaster": self.options.day2_disaster.value,
-            "day3_disaster": self.options.day3_disaster.value,
+            "day1_disaster": self.day1_disaster,
+            "day2_disaster": self.day2_disaster,
+            "day3_disaster": self.day3_disaster,
+            "day4_disaster": self.day4_disaster,
+            "disk_requirement": self.options.disk_requirement.value,
         }
