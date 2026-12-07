@@ -77,7 +77,6 @@ item_table: Dict[str, ItemData] = {
     "nails2": ItemData(1069, ItemClassification.filler),
     "nails3": ItemData(1070, ItemClassification.filler),
     "nails4": ItemData(1071, ItemClassification.filler),
-    "nails5": ItemData(1072, ItemClassification.filler),
     "nav_chip": ItemData(1073, ItemClassification.filler),
     "noodles": ItemData(1074, ItemClassification.filler),
     "nuts_and_bolts": ItemData(1075, ItemClassification.filler),
@@ -93,7 +92,7 @@ item_table: Dict[str, ItemData] = {
     "planks4": ItemData(1086, ItemClassification.filler),
     "poison": ItemData(1087, ItemClassification.filler),
     "remote": ItemData(1088, ItemClassification.filler),
-    "revolver_6": ItemData(1089, ItemClassification.filler),
+    "revolver_0": ItemData(1089, ItemClassification.filler),
     "rifle_6": ItemData(1090, ItemClassification.filler),
     "rifle_ammo": ItemData(1091, ItemClassification.filler),
     "rock": ItemData(1092, ItemClassification.filler),
@@ -149,6 +148,7 @@ item_table: Dict[str, ItemData] = {
     "fingerprint": ItemData(1147, ItemClassification.filler),
     "hose": ItemData(1148, ItemClassification.filler),
     "food_bag": ItemData(1149, ItemClassification.filler),
+    "oil": ItemData(1150, ItemClassification.filler),
 }
 
 PROGRESSION_ITEMS = {

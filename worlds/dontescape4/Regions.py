@@ -15,7 +15,7 @@ REGION_LOCATIONS: Dict[str, List[str]] = {
     ],
     "Day 1 - Wasteland": [
         "canister_empty", "crowbar", "drone", "ignitioncoil",
-        "invoices", "key3", "key4", "nails3", "nails4", "nails5", "planks3",
+        "invoices", "key3", "key4", "nails3", "nails4", "planks3",
         "planks4", "rock", "wheel",
     ],
     "Day 1 - Toxic Gas Event": [

@@ -72,7 +72,6 @@ location_table: Dict[str, Optional[int]] = {
     "nails2": 2069,
     "nails3": 2070,
     "nails4": 2071,
-    "nails5": 2072,
     "nav_chip": 2073,
     "noodles": 2074,
     "nuts_and_bolts": 2075,
@@ -144,4 +143,5 @@ location_table: Dict[str, Optional[int]] = {
     "fingerprint": 2147,
     "hose": 2148,
     "food_bag": 2149,
+    "oil": 2150,
 }
