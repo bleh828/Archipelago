@@ -188,6 +188,9 @@ PROGRESSION_ITEMS = {
     # Day 4 rocket drives (Fuel & Air)
     "welder", "metal_slab", "engine_calibrator", "catalyst", "nav_chip",
     "lioh_filter", "air_tanks", "pills",
+    
+    # Moon items (Release Requirements)
+    "moon_card", "disc1", "disc2"
 }
 
 for item_name in PROGRESSION_ITEMS:
