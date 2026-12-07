@@ -108,20 +108,8 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
 
     set_rule(multiworld.get_entrance("Advance to Day 4", player), can_survive_day3)
 
-    # --- Moon Escape & Win Condition ---
-    def can_reach_moon(state):
-        if not state.has("moon_card", player):
-            return False
-            
-        disk_req = options.disk_requirement.value
-        
-        if disk_req == DiskRequirement.option_one:
-            if not (state.has("disc1", player) or state.has("disc2", player)):
-                return False
-        elif disk_req == DiskRequirement.option_both:
-            if not state.has_all(["disc1", "disc2"], player):
-                return False
-                
+    # --- Day 4 Survival & Win Condition ---
+    def can_survive_day4(state):
         d4 = world.day4_disaster
         fuel_reqs = ["transmission_belt", "outpost_card", "welder", "metal_slab", "engine_calibrator", "catalyst", "nav_chip"]
         air_reqs = ["lioh_filter", "air_tanks", "pills", "transmission_belt", "outpost_card", "welder", "metal_slab"]
@@ -133,5 +121,20 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
             
         return True
 
-    set_rule(multiworld.get_entrance("Advance to Moon", player), can_reach_moon)
-    multiworld.completion_condition[player] = can_reach_moon
+    def can_win(state):
+        if not can_survive_day4(state):
+            return False
+            
+        if not state.has("moon_card", player):
+            return False
+            
+        disk_req = options.disk_requirement.value
+        if disk_req == DiskRequirement.option_one:
+            return state.has("disc1", player) or state.has("disc2", player)
+        elif disk_req == DiskRequirement.option_both:
+            return state.has_all(["disc1", "disc2"], player)
+            
+        return True
+
+    set_rule(multiworld.get_entrance("Advance to Moon", player), can_survive_day4)
+    multiworld.completion_condition[player] = can_win
