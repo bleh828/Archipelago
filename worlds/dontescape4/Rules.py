@@ -71,7 +71,7 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
     def can_survive_day1(state):
         d1 = world.day1_disaster
         bugs = state.has_all(["window_foil1", "window_foil2", "window_foil3", "ducttape", "wrench", "pest1", "pest2", "sonic_remote", "sonic", "pest_note", "bug"], player) and (state.has("canister_empty", player) or state.has("canister2_empty", player))
-        spiders = state.has_all(["window_bars1", "window_bars2", "window_bars3", "ducttape", "spider_note", "spiderpest1", "spiderpest2", "spiderpest3", "spiderpest4", "hammer_handle", "broken_hammer", "wrench", "bear_trap_1", "bear_trap_2"], player) and (state.has("canister_empty", player) or state.has("canister2_empty", player)) and state.has_any({"nails1", "nails2", "nails3", "nails4"}, player)
+        spiders = state.has_all(["window_bars1", "rock", "window_bars2", "window_bars3", "ducttape", "spider_note", "spiderpest1", "spiderpest2", "spiderpest3", "spiderpest4", "hammer_handle", "broken_hammer", "wrench", "bear_trap_1", "bear_trap_2"], player) and (state.has("canister_empty", player) or state.has("canister2_empty", player)) and state.has_any({"nails1", "nails2", "nails3", "nails4"}, player)
         gas = state.has_all(["window_foil1", "window_foil2", "window_foil3", "ducttape", "towel_1", "towel_2", "wrench", "gas_note", "mask_filter", "drone", "chemsuit_dmg_dmg", "chem_glass", "crowbar"], player) and (state.has("canister_empty", player) or state.has("canister2_empty", player))
         
         if d1 == "bugs": return bugs
