@@ -35,6 +35,9 @@ def set_rules(multiworld: MultiWorld, player: int) -> None:
     loc_rule("wire", lambda state: state.has("wrench", player) and (state.has("canister_empty", player) or state.has("canister2_empty", player)))
     loc_rule("canister2_empty", lambda state: state.has("rifle_6", player) or (state.has("revolver_0", player) and state.has("gun_ammo", player)))
     
+    for item in ["stormcatcher1", "stormcatcher2", "stormcatcher3"]:
+        loc_rule(item, lambda state: state.has_all(["whiskey", "bandage", "revolver_0", "gun_ammo"], player))
+
     for item in ["revolver_0", "gun_ammo", "rifle_ammo"]:
         loc_rule(item, lambda state: state.has("shovel", player))
         
